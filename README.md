@@ -1,44 +1,50 @@
-## Hi there 👋
+
+---
+
+## Hi there
+
 ```
   ________________________________________
  |                                        |
- |   Full-Stack Web Systems 
- |   Parallel Architectures • AI          |
- |              |
+ |   Full-stack · TypeScript              |
+ |   NestJS · Next.js · Berlin            |
+ |                                        |
  |________________________________________|
             \   ^__^
              \  (oo)\_______
                 (__)\       )\/\
                     ||----w |
                     ||     ||
-
-
 ```
-### 🔍 Exploring the Frontiers of Compute
 
-Focusing on high-performance systems through **parallel programming paradigms**,  
-building intelligent systems with **modern AI techniques**, and  
-crafting robust solutions via **full-stack web development**.
+I ship TypeScript services. The cow is here for morale. The repos are here for the interview.
 
-## 🛠 What I'm Working On
-
-- **Web Systems**: Building performant full-stack applications with modern frameworks (3 years of experience)
-- **Parallel Programming**: Optimizing algorithms for multi-core architectures using OpenMP/MPI with High performance computers
-- **AI Development**: Playing with Deep Neural Networks mostly (base knowledge)
-
-  
-
-## 🌐 Connect With Me
-
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" width="125">](https://linkedin.com/in/ali-saleem-hasan)
-[<img src="https://img.shields.io/badge/CodeBerg-2185D0?style=for-the-badge&logo=git&logoColor=white" width="130">](https://codeberg.org/AliSaleemHasan?tab=activity)
-
-## 🧠 Why Collaborate With Me?
+**Ali Saleem Hasan** — full-stack engineer in Berlin.  
+EU M.Sc. Computer Science (2026, GPA 4.92/5). Thesis: [DocGen](https://github.com/DocGen-io) — OpenAPI from REST source.  
+Paid work: NestJS, Next.js, PostgreSQL.  
+Portfolio: [ali-hasan.me](https://ali-hasan.me)
 
 ```javascript
-while(true) {
-    explore_new_technology();
-    implement_solution();
-    optimize_performance();
-    share_knowledge();
+while (true) {
+  build();
+  learn();
+  // coffee++;
 }
+```
+
+### What to clone
+
+| Repo | What it actually is |
+|---|---|
+| [DocGen-io](https://github.com/DocGen-io) | M.Sc. RAG system: Tree-sitter + Haystack + Weaviate + Celery. Local compose. |
+| [NowHere-backend](https://github.com/AliSaleemHasan/NowHere-backend) | Five NestJS services over **NATS**. Portfolio demo, no production URL. |
+| [NowHere-frontend](https://github.com/AliSaleemHasan/NowHere-frontend) | Expo client for the same demo. |
+| [real-time-action-detection](https://github.com/AliSaleemHasan/real-time-action-detection) | Bachelor thesis: pose + LSTM on a laptop. |
+
+Also listed on [xyst.cc](https://xyst.cc) (Charm++/MPI contributor — not a C++ job).
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/ali-saleem-hasan) · [ali-hasan.me](https://ali-hasan.me) · contact@ali-hasan.me
+
+Open to mid-level backend or full-stack roles on English-speaking teams.
